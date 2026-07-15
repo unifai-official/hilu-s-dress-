@@ -1,0 +1,54 @@
+<!DOCTYPE html>
+<html lang="he" dir="rtl">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>The Collection</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,300;0,400;0,500;1,400&family=Jost:wght@300;400;500&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="styles.css" />
+</head>
+<body>
+  <!-- Header -->
+  <header class="site-header" id="siteHeader">
+    <div class="header-inner">
+      <button class="menu-toggle" id="menuToggle" aria-label="Menu">
+        <span></span><span></span><span></span>
+      </button>
+      <a href="#top" class="wordmark">the collection<span class="dot">.</span></a>
+      <div class="header-spacer"></div>
+    </div>
+    <!-- Brand tab bar -->
+    <nav class="tabbar" id="tabbar" aria-label="Brands"></nav>
+  </header>
+
+  <main id="top">
+    <!-- Hero -->
+    <section class="hero">
+      <p class="hero-kicker">Curated Wardrobe · 2026</p>
+      <h1 class="hero-title">A collection<br /><em>worth wearing.</em></h1>
+      <p class="hero-sub">חמישה בתי אופנה. עשרה מבטים. ארון עבודה אחד שנאסף בקפידה.</p>
+      <a href="#brands" class="hero-cta">גללי לגלריה</a>
+    </section>
+
+    <!-- Brand sections rendered here -->
+    <div id="brands" class="brands"></div>
+  </main>
+
+  <footer class="site-footer">
+    <div class="footer-word">the collection<span class="dot">.</span></div>
+    <p>© 2026 · Curated with care</p>
+  </footer>
+
+  <!-- Lightbox -->
+  <div class="lightbox" id="lightbox" aria-hidden="true">
+    <button class="lb-close" id="lbClose" aria-label="Close">&times;</button>
+    <button class="lb-nav lb-prev" id="lbPrev" aria-label="Previous">&#8249;</button>
+    <img class="lb-img" id="lbImg" alt="" />
+    <button class="lb-nav lb-next" id="lbNext" aria-label="Next">&#8250;</button>
+  </div>
+
+  <script src="script.js"></script>
+</body>
+</html>
